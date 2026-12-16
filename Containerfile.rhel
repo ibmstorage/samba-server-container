@@ -28,6 +28,7 @@ EXPOSE 445
 ENV SAMBACC_CONFIG="/etc/samba/container.json:/etc/samba/users.json"
 ENV SAMBA_CONTAINER_ID="demo"
 ENV SAMBA_SPECIFICS="$SAMBA_SPECIFICS"
+ENV SAMBACC_EXTRA_SETUP="krb5_ad_algos"
 ENTRYPOINT ["samba-container"]
 CMD ["run", "smbd"]
 
